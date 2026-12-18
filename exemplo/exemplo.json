@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Garden bed",
+      "group": "loam",
+      "ph": 6.4,
+      "organic_pct": 5.2,
+      "clay_pct": 28
+    },
+    {
+      "name": "Clay patch",
+      "group": "clay",
+      "ph": 7.8,
+      "organic_pct": 2.1,
+      "clay_pct": 55
+    },
+    {
+      "name": "Forest floor",
+      "group": "organic",
+      "ph": 5.3,
+      "organic_pct": 8.4,
+      "clay_pct": 18
+    },
+    {
+      "name": "Sandy corner",
+      "group": "sand",
+      "ph": 6.9,
+      "organic_pct": 1.2,
+      "clay_pct": 8
+    },
+    {
+      "name": "Compost mix",
+      "group": "compost",
+      "ph": 6.7,
+      "organic_pct": 12,
+      "clay_pct": 22
+    }
+  ]
+}
